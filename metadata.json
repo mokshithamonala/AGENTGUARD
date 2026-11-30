@@ -1,0 +1,8 @@
+{
+  "name": "AGENTGUARD",
+  "description": "Autonomous AI security intelligence and engineering platform that investigates GitHub pull requests, coordinates specialist security agents, verifies evidence, governs actions, and protects development workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
